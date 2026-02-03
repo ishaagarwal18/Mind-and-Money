@@ -1,0 +1,21 @@
+<component name="libraryTable">
+  <library name="jdk-24">
+    <ANNOTATIONS>
+      <root url="file://C:/Program Files/Java/jdk-24" />
+    </ANNOTATIONS>
+    <CLASSES>
+      <root url="file://C:/Program Files/Java/jdk-24" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="file://C:/Program Files/Java/jdk-24" />
+    </JAVADOC>
+    <NATIVE>
+      <root url="file://C:/Program Files/Java/jdk-24" />
+    </NATIVE>
+    <SOURCES>
+      <root url="file://C:/Program Files/Java/jdk-24" />
+    </SOURCES>
+    <jarDirectory url="file://C:/Program Files/Java/jdk-24" recursive="false" />
+    <jarDirectory url="file://C:/Program Files/Java/jdk-24" recursive="false" type="SOURCES" />
+  </library>
+</component>
